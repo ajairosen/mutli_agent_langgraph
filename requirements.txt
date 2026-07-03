@@ -1,0 +1,7 @@
+ipykernel
+langgraph
+langchain_community
+langchain_openai
+langchain_tavily
+langchain_experimental
+beautifulsoup4
